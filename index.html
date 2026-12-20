@@ -3879,5 +3879,7 @@ n.innerHTML='<span class="x" onclick="closeM(\'how\')">✕</span><div class="k">
 '<div class="st g"><span class="n">🎁</span><span class="t"><b>100 XP topla, Şans Kutusu\u2019na katıl</b><small>Kartını X\u2019te paylaş, üstteki Şans Kutusu\u2019ndan formu doldur</small></span></div>'+
 '<div class="tp">Takıldın mı?<button type="button" onclick="closeM(\'how\');var b=document.getElementById(\'sc\');if(b&&!b.classList.contains(\'on\'))b.click()">✦ Tıklanabilirleri göster</button></div>';
 })();
+/* 8) erisilebilirlik: sifre kutusu etiketi */
+(function(){const f=()=>{const i=document.getElementById('dpw');if(i&&!i.getAttribute('aria-label'))i.setAttribute('aria-label','Klasör şifresi')};f();setInterval(f,2000)})();
 </script>
 </body></html>
