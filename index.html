@@ -2686,7 +2686,7 @@ window.caught=caught=function(){clearInterval(trapT);if(!ST.trap){ST.trap='caugh
  <p><a href="https://support.looptech.io/en/articles/16727499-how-to-spot-scams-and-phishing" target="_blank" rel="noopener noreferrer">🛡️ Dolandırıcılıktan korunma rehberi ↗</a></p></div>`;try{sfx('nope')}catch(_){}try{tone(180,.5,'sawtooth',.05)}catch(_){}};
 window.safe=safe=function(){clearInterval(trapT);if(!ST.trap)ST.trap='safe';
  G('wbody').innerHTML=`<div class="tles"><div class="sc"><span class="pp2"></span><span class="bin">🗑️</span></div><h2>🛡️ Aferin kaptan!</h2>
- <p>Sahte airdrop'u fark ettin ve çöpe attın. Geri sayım, “bedava” ve “özel anahtarını gir” üçlüsü her zaman korsandır. Kaçan ✕ düğmesi de cabası. 😄</p>
+ <p>Sahte airdrop'u fark ettin ve çöpe attın. Geri sayım, “bedava” ve “özel anahtarını gir” üçlüsü her zaman korsandır. 😄</p>
  <p>Gerçek sürpriz mi? O mühürlü ve <b>🎁 Şans Kutusu</b>’nda. Kimse senden özel anahtarını istemeyecek.</p>
  <p><a href="https://support.looptech.io/en/articles/16727499-how-to-spot-scams-and-phishing" target="_blank" rel="noopener noreferrer">🛡️ Loop Destek: dolandırıcılıktan nasıl korunurum? ↗</a></p></div>`;try{sfx('win')}catch(_){}try{burst(innerWidth/2,innerHeight/2,40)}catch(_){}};
 const _o=openApp;window.openApp=openApp=function(k){if(k==='sec'){document.querySelectorAll('.xballoon').forEach(e=>e.remove());return LOOPMAIL()}return _o(k)};
@@ -2981,7 +2981,7 @@ window.caught=caught=function(){try{clearInterval(trapT)}catch(_){}if(!ST.trap){
 window.safe=safe=function(){try{clearInterval(trapT)}catch(_){}if(!ST.trap)ST.trap='safe';
  const cl=[['👀','Adresi okudun','<code>l00ptech</code> sahteydi, sen fark ettin.'],['🐢','Acele etmedin','Geri sayıma kanmadın.'],['🔑','Anahtarını korudun','Özel anahtarın sadece sende kalır.']];
  G('wbody').innerHTML=`<div class="tl2 om-ok"><div class="w"><div class="scn"><span class="pp"></span><span class="bin">🗑️</span>${[[30,40],[70,20],[62,70],[25,80]].map((p,i)=>`<span class="om-sp" style="left:${p[0]}%;top:${p[1]}%;animation-delay:${1+i*.12}s">✨</span>`).join('')}</div>
- <h2>🛡️ Aferin kaptan!</h2><p class="sub">Sahte airdrop'u fark ettin ve çöpe attın. Kaçan ✕ düğmesi de cabası. 😄</p>
+ <h2>🛡️ Aferin kaptan!</h2><p class="sub">Sahte airdrop'u fark ettin ve çöpe attın. 😄</p>
  <div class="cl">${cl.map((c,i)=>`<div style="animation-delay:${.6+i*.18}s"><i>${c[0]}</i><span><b>${c[1]}</b><span>${c[2]}</span></span></div>`).join('')}</div>
  <p class="sub" style="margin-top:14px">Gerçek sürpriz mi? O <b>🎁 Şans Kutusu</b>’nda ve kimse senden özel anahtarını istemeyecek.</p>
  <div class="rw"><a class="s" href="${HC}" target="_blank" rel="noopener noreferrer">🛡️ Korunma rehberi ↗</a></div></div></div>`;
@@ -3885,5 +3885,13 @@ n.innerHTML='<span class="x" onclick="closeM(\'how\')">✕</span><div class="k">
 (function(){const f=()=>{const i=document.getElementById('dpw');if(i&&!i.getAttribute('aria-label'))i.setAttribute('aria-label','Klasör şifresi')};f();setInterval(f,2000)})();
 /* 9) Baslat menusu: kucuk ekranda liste kesilmesin, kaydirilabilsin */
 document.head.insertAdjacentHTML('beforeend','<style id="s63e">#xsm{max-height:calc(100vh - 60px);display:flex;flex-direction:column}#xsm .b{min-height:0;flex:1 1 auto;overflow:hidden}#xsm .b .l{max-height:calc(100vh - 170px);overflow-y:auto;overscroll-behavior:contain}</style>');
+</script>
+<script id="j64">/* v40: genis ekranda yan bosluklar: odanin bulanik uzantisi arka plana */
+(function(){try{
+ const st=document.createElement('style');st.textContent='#sbg{position:fixed;inset:48px 0 0 0;z-index:0;pointer-events:none;background-size:cover;background-position:center;filter:blur(26px) brightness(.5) saturate(1.1);transform:scale(1.08)}#sbg:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}';
+ document.head.appendChild(st);
+ const b=document.createElement('div');b.id='sbg';b.setAttribute('aria-hidden','true');b.style.backgroundImage='url("'+ROOMIMG+'")';
+ const sc=document.getElementById('scene');if(sc&&sc.parentNode)sc.parentNode.insertBefore(b,sc);
+}catch(e){}})();
 </script>
 </body></html>
